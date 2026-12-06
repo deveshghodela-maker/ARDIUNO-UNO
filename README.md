@@ -21,7 +21,7 @@ this project is to compile & upload an Arduino program to blink an LED at regula
  LED,
  USB(type A to type B),
  Resistor,
- Breadboard,
+ Breadboard(if you want other than ledPin = 13)
  Jumperwire,
  Laptop/PC.
  <br>
