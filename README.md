@@ -1,9 +1,11 @@
 # ARDIUNO-UNO
 PROJECTS RELATED TO ARDUINO UNO BOARD.
 <br>
+
 ## Introduction
 this project is to compile & upload an Arduino program to blink an LED at regular interval of time.
 <br>
+
 ## objective 
 - understand basic working of an Arduino board.
 <br>
@@ -11,7 +13,8 @@ this project is to compile & upload an Arduino program to blink an LED at regula
 <br>
 - To understand the delay() function in Arduino programming 
 <br>
-## components required 
+
+## components required :
  Arduino UNO,
  LED,
  USB(type A to type B),
@@ -20,7 +23,8 @@ this project is to compile & upload an Arduino program to blink an LED at regula
  Jumperwire,
  Laptop/PC.
  <br>
-## Circuit connection 
+
+## Circuit connection  
 <br>
 Connect the LED anode (positive terminal) to Digital Pin 13 through a 220Ω resistor.
 <br>
