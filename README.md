@@ -19,7 +19,9 @@ this project is to compile & upload an Arduino program to blink an LED at regula
  Breadboard,
  Jumperwire,
  Laptop/PC.
+ <br>
 ## Circuit connection 
+<br>
 Connect the LED anode (positive terminal) to Digital Pin 13 through a 220Ω resistor.
 <br>
 Connect the LED cathode (negative terminal) to the GND pin of Arduino.
